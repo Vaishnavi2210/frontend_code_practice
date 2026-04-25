@@ -1,0 +1,44 @@
+#subscribe-button{
+    background-color: rgb(187, 32, 32);
+    color:white;
+    font-weight: bold;
+    letter-spacing: 1px;
+    border: none;
+    border-radius: 2px;
+    padding: 5pxb;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+#subscribe-button:hover{
+    cursor: pointer;
+}
+
+#subscribe-button img{
+    background-image: url('bell1.png');
+    background-repeat: no-repeat;
+    background-position: left center;
+}
+
+
+#tweet-button{
+    background-color: rgb(92, 173, 239);
+    height: 24px;
+    border-radius: 12px;
+    border:none;
+    color:white;
+    padding-left: 15px;
+    padding-right: 15px;
+    letter-spacing: .5px;
+}
+
+
+#parent-container{
+    background-color: yellow;
+}
+
+
+#parent-container > h1{
+    background-color: red;
+}

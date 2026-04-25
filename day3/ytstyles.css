@@ -1,0 +1,157 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+.video-thumbnail{
+    width: 300px;
+    position: relative;
+}
+
+.video-thumbnail img{
+    width:100%;
+}
+
+.video-info{
+    width: 300px;
+}
+.channel-image{
+    display: inline-block;
+    width:50px;
+    vertical-align: top;
+}
+
+.channel-image img{
+    width:100%;
+    border-radius: 50%;
+}
+.video-details
+{
+    display: inline-block;
+    width:240px;
+    vertical-align: top;
+}
+
+.video-title {
+    font-size: 19px;
+    margin-bottom: 10px;
+}
+
+
+.video-author{
+    font-size: 19px;
+    margin-bottom: 10px;
+}
+
+.video-stats{
+    font-size: 19px;
+    margin-bottom: 10px;
+}
+
+.video-card{
+    display: inline-block;
+    margin-right: 10px;
+    /* border: 1px solid black; */
+}
+
+.video-grid{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    column-gap: 10px;
+    row-gap: 10px;
+    margin-left: 120px;
+}
+
+.header{
+    display: flex;
+    flex-direction: row;
+    height: 80px;
+}
+
+.left-section{
+    flex: 1;
+    height: 78px;
+    /* background-color: lightblue; */
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.mid-section{
+    flex: 4;
+    height: 78px;
+    /* background-color: lightpink; */
+    display: flex;
+    align-items: center;
+    margin-right: 50px;
+}
+
+.mid-section input{
+    flex:3;
+    height: 32px;
+    border: 1px solid rgb(198, 194, 194);
+    border-radius: 2px;
+}
+
+.mid-section img{
+    /* flex:1; */
+    height: 28px;
+    background-color: lightgray;
+    width: 28px ;
+    border-radius: 14px;
+}
+.right-section{
+    flex: 1;
+    height: 78px;
+    /* background-color: lightblue; */
+}
+
+.left-section img{
+    height: 30px;
+}
+
+.right-section
+{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.right-section img{
+    height: 30px;
+}
+
+.thumbnail-image
+{
+    position: relative;
+}
+
+.timing{
+    background-color: black;
+    color:white;
+    font-size: 18px;
+    position: absolute;
+    bottom:10px;
+    right: 20px;
+}
+
+.sidebar{
+    display: flex;
+    flex-direction: column;
+    position: fixed;
+    left:0px;
+    top: 80px;
+}
+
+.sidebar-button {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: white;
+}
+.sidebar-button img{
+    height: 100px;
+}
+
+.sidebar-button :hover{
+    background-color: lightgray;
+}

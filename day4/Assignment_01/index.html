@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration form</title>
+
+   <style>
+       /* Page Background */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #74ebd5, #acb6e5);
+    margin: 0;
+    padding: 0;
+}
+
+/* Main Container */
+.container {
+    width: 420px;
+    margin: 50px auto;
+    background: #ffffff;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0px 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+/* Heading */
+h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #333333;
+}
+
+/* Fieldset */
+fieldset {
+    border: 1px solid #dddddd;
+    border-radius: 8px;
+    padding: 15px;
+    margin-bottom: 15px;
+}
+
+/* Legend */
+legend {
+    font-weight: bold;
+    color: #444444;
+    padding: 0 10px;
+}
+
+/* Labels */
+label {
+    display: block;
+    margin-top: 10px;
+    font-size: 14px;
+    color: #555555;
+}
+
+/* Inputs */
+input, select, textarea {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    border-radius: 6px;
+    border: 1px solid #cccccc;
+    transition: 0.3s;
+    font-size: 14px;
+}
+
+/* Focus Effect */
+input:focus, select:focus, textarea:focus {
+    border-color: #007bff;
+    outline: none;
+    box-shadow: 0 0 5px rgba(0,123,255,0.5);
+}
+
+/* Inline elements (radio/checkbox) */
+.inline {
+    width: auto;
+    margin-right: 5px;
+}
+
+.gender-row {
+    display: inline-block;
+    align-items: center;
+    gap: 10px;
+    margin-top: 10px;
+}
+
+.gender-row input {
+    margin-left: 10px;
+}
+
+/* Button */
+button {
+    width: 100%;
+    padding: 12px;
+    background: #007bff;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    margin-top: 15px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+/* Button Hover */
+button:hover {
+    background: #0056b3;
+}
+   </style>
+</head>
+<body>
+    <h2>Student Registration</h2>
+    
+    <form>
+
+        <fieldset>
+            <legend>Personal Info</legend>
+
+       <label for="name">Full Name:</label>
+       <input type="text" placeholder="Enter name" required>
+
+       <label for="email">Email:</label>
+       <input type="email" placeholder="Enter email" required>
+
+       <label for="Phone">Phone:</label>
+       <input type="tel" placeholder="Enter Phone" required>
+
+       <label for="address">Address:</label>
+       <textarea id="address" placeholder="Enter address"></textarea>
+       
+       </fieldset>
+
+       <fieldset>
+
+          <legend>Other Details</legend>
+       
+          <div class="gender-row">
+          <label>Gender:</label>
+
+        <input type="radio" name="gender" id="male" class="inline-block">
+        <label for="male" class="inline-block">Male</label>
+
+        <input type="radio" name="gender" id="female" class="inline-block">
+        <label for="female" class="inline-block">Female</label>
+       
+        </div>
+
+        <label for="course">Course</label>
+        <select id="course">
+            <option>Java</option>
+            <option>Python</option>  
+            <option>Web Devlopment</option>  
+            <option>Data Analyst</option>
+            <option>Data Science</option>
+        </select>
+
+
+         <label>Interest In</label>
+         <input type="checkbox"> Backend
+         <input type="checkbox"> Frontend
+         <input type="checkbox"> Full Stack
+
+
+         <label for="resume">Upload Resume</label>
+         <input type="file" id="resume">
+        </fieldset>
+
+
+        <button type="submit">Register</button>
+    </form>
+</body>
+</html>

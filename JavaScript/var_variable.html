@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<script>
+    //variables is javaScript
+    // 1. var - function scope/ global scope (old style) can be re declare and reinitialized in same scope, can be declare only without initialize.
+    
+    // 2. let - block scop, can not redeclare, but reinitialize in same scope, can be declare without initialized.
+   
+    // 3. const - block scope, cannot re-declare or re initialize, declare and initialize same time otherwiese error
+
+
+     // var - function scope / global scope
+    // can be redeclare ✔
+    // can be reassign ✔
+    // ignores block scope ❌
+    // var function scop means not respect { } , any block, in function anywhere it can be used.
+
+  var d=40;  //global scope
+
+  function display()
+  {
+       var a=10
+       if(a>5) //true
+       {
+         var b=50
+         console.log(b)  //50
+         console.log(a)  //10
+
+         var b;
+            b = 20; // ✔ allowed
+
+       }
+       else
+       {
+                //var c=undefined  hoisted value declare the variable at the top of its scope
+
+         var c=30;   // c is hoist in function scope 
+                     // but initialized only if else runs
+
+                     //👉 In your case:
+                     //else is false → c undefined / error chance
+
+       }
+       console.log(a) // ✔ 10 (accessible outside block)
+       console.log(b)  // ✔ 10 (function scope)
+       console.log(d) 
+       console.log(c)  // // ✔ 30 (NOT block scoped)
+
+       var e;  // variable declaration
+       e=100;  // variable initialization
+
+       var e;   // re-declare in same scope
+       e=200;   // re-initialize in same scope
+    
+    }
+
+    display()
+
+
+</script>
+<body>
+
+ // Why var is not preferred?
+
+// Because var ignores block scope and can lead to unexpected behavior due to hoisting and redeclaration issues.”
+
+//must be initialized at the time of declaration.
+
+🚀 Pro Tip
+
+✔ Use const by default
+✔ Use let only when value changes
+❌ Avoid var in modern JS
+
+    
+</body>
+</html>

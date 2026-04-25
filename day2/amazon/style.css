@@ -1,0 +1,16 @@
+#unoredered-list
+{
+    list-style: none;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    background-color: yellow;
+    text-decoration: none;
+    font-family: 'Courier New', 'Courier New', Courier, monospace;
+    text-decoration-style: none;
+}
+
+#unordered-list li{
+    color: red;
+    cursor: pointer;
+}

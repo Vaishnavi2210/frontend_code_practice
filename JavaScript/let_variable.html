@@ -1,0 +1,52 @@
+   <!DOCTYPE html>
+   <html lang="en">
+   <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+         //  variable let:
+        //  let - block scop, can not redeclare, but reinitialize in same scope, can be declare without initialized.
+    
+         // let - block scope
+        // can be reassign ✔
+        // cannot redeclare ❌
+        // can be declared without initialization ✔
+
+        function display()
+        {
+            if(true){
+                let a=20
+
+                console.log(a)  // ✔ 20
+
+                let b; // can be declare only
+                
+                b=10;  //✔ allowed (initialize later)
+
+                let c;
+                console.log(c)
+
+                b=199; // can be re-initialize but cannot re-declare in same scope
+                       // ✔ reassign allowed
+
+             // let c = 100;
+            // let c = 200; ❌ redeclare not allowed
+            }
+
+            console.log(a)  // Uncaught ReferenceError: a is not defined (bcoz let is block scope)
+      // ❌ ReferenceError: a is not defined (block scope)
+
+        }
+        display()
+    
+  </script> 
+ 
+
+
+</head>
+   <body>
+    
+   </body>
+   </html>
+

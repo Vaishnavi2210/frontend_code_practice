@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+
+        // variable const
+        // const - block scope, cannot re-declare or re initialize, declare and initialize same time otherwiese error
+
+        // const - block scope
+    // cannot redeclare ❌
+    // cannot reassign ❌
+    // must initialize at time of declaration ✔
+
+    function display() {
+
+        if (true) {
+
+            const a = 20;
+            console.log(a); // ✔ 20
+
+            const b = 10;
+            // b = 30; ❌ not allowed (reassignment error)
+
+            // const c; ❌ not allowed (must initialize)
+        }
+
+        console.log(a); 
+        // ❌ ReferenceError: a is not defined
+        // because const is block scoped
+    }
+
+    display();
+
+
+    </script>
+</head>
+<body>
+    
+</body>
+</html>
